@@ -55,13 +55,18 @@ python -m venv venv
 source venv/bin/activate
 `````
 
-This will activate the virtual python environment.
+This will activate the virtual python environment. Your shell prompt should change to show that you are now working in the venv.
+For example, the prompt should look something like:
+
+* (venv) msm@msm-XPS-15-9560:~/Projects/MagicLanternWorkbench/TACTIC-Docs$
 
 ## Install the **material** Theme
 
 `````
 pip install mkdocs-material
 `````
+
+This installs the material theme in the venv.
 
 # Build Details
 
