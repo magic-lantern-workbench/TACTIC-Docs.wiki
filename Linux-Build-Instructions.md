@@ -9,9 +9,17 @@ host development platform.
 * mkdocs
 * mkdocs-material
 
-# Details
+## Install Source
 
-This method installs the theme locally along with its primary dependencies like MkDocs and Markdown.
+Use the **magiclantern** branch to install the TACTIC-Docs project. The main branch is currently broken.
+
+`````
+git clone 
+`````
+
+# Install the Dependencies
+
+This method installs the mkdocs theme locally along with its primary dependencies like MkDocs and Markdown.
 
 ## Verify Python & Pip
 
@@ -28,7 +36,7 @@ Use the following if **pip** is not installed:
 sudo apt install python3-pip
 `````
 
-## Set up a Virtual Environment (Optional but recommended)
+## Set up a Virtual Environment (Optional)
 
 Use the following if **venv** is not installed:
 
@@ -36,9 +44,23 @@ Use the following if **venv** is not installed:
 sudo apt install python3.12-venv
 `````
 
-## Create and activate an isolated environment for your project:
+## Create and activate an isolated environment for your project
 
 `````
+cd TACTIC-Docs
 python -m venv venv
 source venv/bin/activate
 `````
+
+This will activate the virtual python environment.
+
+## Install the **material** Theme
+
+`````
+pip install mkdocs-material
+`````
+
+# Build Details
+
+## QuickStart
+
