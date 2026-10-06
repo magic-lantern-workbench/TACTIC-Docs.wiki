@@ -13,6 +13,12 @@ host development platform.
 
 # Details
 
+## Install the Source
+
+`````
+git clone git@github.com:magic-lantern-workbench/TACTIC-Docs.git
+`````
+
 This method installs the theme locally along with its primary dependencies like MkDocs and Markdown.
 
 ## Verify Python & Pip
