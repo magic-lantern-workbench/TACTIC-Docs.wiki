@@ -72,9 +72,9 @@ This installs the material theme in the venv.
 
 Use **mkdocs** to build the documentation.
 
-## QuickStart
+## Quick Start
 
-To build the QuickStart guide, do the following
+To build the Quick Start guide, do the following
 
 `````
 cd  TACTIC-Docs/quick-start
