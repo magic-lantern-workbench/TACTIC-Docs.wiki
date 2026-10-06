@@ -9,12 +9,15 @@ host development platform.
 * mkdocs
 * mkdocs-material
 
-## Install Source
+# Install Source
 
-Use the **magiclantern** branch to install the TACTIC-Docs project. The main branch is currently broken.
+Use the **magiclantern** branch to install the TACTIC-Docs project. The main branch is currently broken and is no longer being supported
+by Southpaw Technology.
 
 `````
-git clone 
+git clone git@github.com:magic-lantern-workbench/TACTIC-Docs.git
+cd TACTIC-Docs
+git checkout magiclantern
 `````
 
 # Install the Dependencies
@@ -62,5 +65,22 @@ pip install mkdocs-material
 
 # Build Details
 
+Use **mkdocs** to build the documentation.
+
 ## QuickStart
 
+To build the QuickStart guide, do the following
+
+`````
+cd  TACTIC-Docs/quick-start
+mkdocs build
+`````
+
+To server the QuickStart guide, execute
+
+`````
+cd  TACTIC-Docs/quick-start
+mkdocs serve
+`````
+
+By default, the configuration is set up to serve the pages on _http://localhost:9000/tactic/community/link/docs/_.
