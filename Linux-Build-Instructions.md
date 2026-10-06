@@ -77,15 +77,33 @@ Use **mkdocs** to build the documentation.
 To build the Quick Start guide, do the following
 
 `````
-cd  TACTIC-Docs/quick-start
+cd TACTIC-Docs/quick-start
 mkdocs build
 `````
 
-To server the QuickStart guide, execute
+To server the Quick Start guide, execute
 
 `````
-cd  TACTIC-Docs/quick-start
+cd TACTIC-Docs/quick-start
 mkdocs serve
 `````
 
 By default, the configuration is set up to serve the pages on _http://localhost:9000/tactic/community/link/docs/_.
+
+## Developer
+
+To build the Developer guide, do the following
+
+`````
+cd TACTIC-Docs/developer
+mkdocs build
+`````
+
+To server the Developer guide, execute
+
+`````
+cd TACTIC-Docs/developer
+mkdocs serve
+`````
+
+By default, the configuration is set up to serve the pages on _http://localhost:9000_
