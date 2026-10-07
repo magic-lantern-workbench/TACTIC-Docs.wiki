@@ -1,4 +1,9 @@
-Welcome to the TACTIC-Docs wiki!
+Welcome to the Magic Lantern Workbench TACTIC-Docs wiki!
 
 This wiki provides information on how to build and publish the TACTIC documentation. The goal will be to make these pages available
-on the Github project page, no longer requiring Southpaw Technology's community web site.
+on a Github project page, no longer requiring Southpaw Technology's community web site which appears to be inactive.
+
+In addition to making this documentation available again, the **magiclantern** branch will add additional information specific to the
+Magic Lantern Workbench toolchain.
+
+There is no plan to integrate this documentation back into the Southpaw
