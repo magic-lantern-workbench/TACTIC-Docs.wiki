@@ -6,4 +6,5 @@ on a Github project page, no longer requiring Southpaw Technology's community we
 In addition to making this documentation available again, the **magiclantern** branch will add additional information specific to the
 Magic Lantern Workbench toolchain.
 
-There is no plan to integrate this documentation back into the Southpaw
+There is no plan to integrate this documentation back into the [Southpaw-TACTIC](https://github.com/Southpaw-TACTIC/TACTIC-Docs) documentation
+tree unless a demand becomes apparent to TACTIC users.
