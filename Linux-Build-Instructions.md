@@ -81,7 +81,7 @@ cd TACTIC-Docs/quick-start
 mkdocs build
 `````
 
-To server the Quick Start guide, execute
+To serve the Quick Start guide, execute
 
 `````
 cd TACTIC-Docs/quick-start
@@ -99,7 +99,7 @@ cd TACTIC-Docs/developer
 mkdocs build
 `````
 
-To server the Developer guide, execute
+To serve the Developer guide, execute
 
 `````
 cd TACTIC-Docs/developer
